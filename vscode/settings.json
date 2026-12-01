@@ -26,6 +26,23 @@
   "[jsonc]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
+  "[markdown]": {
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "editor.unicodeHighlight.invisibleCharacters": false,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.tabSize": 2,
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off",
+    },
+    "editor.wordWrap": "bounded",
+    "editor.wordWrapColumn": 100,
+    "cSpell.fixSpellingWithRenameProvider": true,
+    "cSpell.advanced.feature.useReferenceProviderWithRename": true,
+    "cSpell.advanced.feature.useReferenceProviderRemove": "/^#+\\s/",
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
   "[python]": {
     "editor.formatOnType": true,
   },
@@ -109,6 +126,10 @@
       "commands": ["workbench.action.toggleSidebarVisibility"],
     },
     {
+      "before": ["<leader>", "J"],
+      "commands": ["editor.action.insertSnippet"],
+    },
+    {
       "before": ["<leader>", "1"],
       "commands": ["workbench.action.focusFirstEditorGroup"],
     },
@@ -134,12 +155,6 @@
   "vim.showMarksInGutter": true,
   "vim.smartRelativeLine": true,
   "vim.smartcase": true,
-  "vim.statusBarColorControl": true,
-  "vim.statusBarColors.insert": ["#4c0819", "#ffffff"],
-  "vim.statusBarColors.normal": ["#2A4930", "#ffffff"],
-  "vim.statusBarColors.visual": ["#037d6e", "#ffffff"],
-  "vim.statusBarColors.visualblock": ["#037d6e", "#ffffff"],
-  "vim.statusBarColors.visualline": ["#037d6e", "#ffffff"],
   "vim.useSystemClipboard": true,
   "vim.visualModeKeyBindings": [
     {
@@ -149,11 +164,8 @@
   ],
   "vim.whichwrap": "h,l",
   "workbench.colorTheme": "Tokyo Night",
-  "workbench.colorCustomizations": {
-    "statusBar.background": "#2A4930",
-    "statusBar.noFolderBackground": "#2A4930",
-    "statusBar.debuggingBackground": "#2A4930",
-    "statusBar.foreground": "#ffffff",
-    "statusBar.debuggingForeground": "#ffffff",
+  "[yaml]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
+  "rust-analyzer.linkedProjects": ["./Cargo.toml"],
 }

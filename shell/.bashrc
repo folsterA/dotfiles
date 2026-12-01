@@ -41,11 +41,8 @@ PS1='\[\033]0;$TITLEPREFIX:$PWD\007\]\[\033[38;5;28m\]\u@\h \[\033[38;5;230m\]\w
 alias ll='ls -alF'
 alias la='ls -A'
 alias l='ls -C -F'
-alias gs='git status -sb'
-alias ga='git add -A'
-alias gc='git commit'
-alias gp='git push'
 alias gl='git log --oneline --graph --decorate --all'
+alias git-prune-dead="git fetch --prune && git branch -vv | grep ': gone]' | awk '{print \$1}' | xargs git branch -D"
 
 # cross-platform open command
 if [[ "$OSTYPE" == "msys" ]]; then
